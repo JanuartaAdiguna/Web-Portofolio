@@ -3,10 +3,14 @@ import Lenis from 'lenis';
 import 'lenis/dist/lenis.css';
 import './styles/main.css';
 import { initEdgerunnersMoon } from './ascii/edgerunnersMoon.js';
+import { initContactEmail } from './components/contactEmail.js';
+import { initScrambleText } from './components/scrambleText.js';
+import { initTechMarquee } from './components/techMarquee.js';
 
 const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 let lenis = null;
 let moonController = null;
+let scrambleController = null;
 
 function setupSmoothScroll(isReducedMotion) {
   if (isReducedMotion) {
@@ -70,6 +74,17 @@ async function bootstrap() {
   setupSmoothScroll(isReducedMotion);
   setupHeaderAndMobileNav();
 
+  const marqueeTrack = document.getElementById('tech-marquee-track');
+  initTechMarquee(marqueeTrack);
+  initContactEmail();
+
+  const scrambleEl = document.getElementById('hero-scramble');
+  if (scrambleEl) {
+    scrambleController = initScrambleText(scrambleEl, {
+      reducedMotion: isReducedMotion,
+    });
+  }
+
   const canvas = document.getElementById('moon-ascii-canvas');
   if (canvas) {
     try {
@@ -85,6 +100,9 @@ async function bootstrap() {
     setupSmoothScroll(event.matches);
     if (moonController) {
       moonController.setReducedMotion(event.matches);
+    }
+    if (scrambleController) {
+      scrambleController.setReducedMotion(event.matches);
     }
   });
 }

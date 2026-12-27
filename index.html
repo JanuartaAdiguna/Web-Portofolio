@@ -55,7 +55,7 @@
       <section class="hero" aria-label="Introduction">
         <div class="hero-copy">
           <div class="hero-badge" role="status">
-            <span class="badge-dot" aria-hidden="true"></span>
+            <span class="status-dot" aria-hidden="true"></span>
             <span>OPEN TO COLLABORATE</span>
           </div>
 
@@ -66,8 +66,15 @@
 
           <p class="hero-subtitle">
             Informatics student at Universitas Udayana exploring
-            <br class="desktop-br" />
-            applied AI/ML and NLP
+            <br />
+            <span class="sr-only">
+              Artificial Intelligence, Machine Learning, Natural Language Processing, and UI/UX
+              Design.
+            </span>
+            <span class="scramble-slot" aria-hidden="true">
+              <span class="scramble-sizer">Natural Language Processing</span>
+              <span class="scramble-text" id="hero-scramble">Artificial Intelligence</span>
+            </span>
           </p>
 
           <a href="#projects" class="btn-outline hero-cta">View Projects</a>
@@ -91,29 +98,31 @@
         </div>
       </section>
 
-      <!-- Section 01: About -->
-      <section class="section" id="about" aria-labelledby="about-heading">
-        <div class="container">
-          <div class="section-header">
-            <p class="section-index">01 // ABOUT</p>
-            <h2 class="section-title" id="about-heading">Identity &amp; Focus</h2>
-          </div>
+      <!-- Tech Stack Marquee -->
+      <section class="tech-marquee" aria-label="Technology stack">
+        <div class="marquee-viewport">
+          <div class="marquee-track" id="tech-marquee-track"></div>
+        </div>
+      </section>
 
-          <div class="about-grid">
-            <div class="about-narrative">
-              <p class="about-lead">
-                I&rsquo;m <strong>I Kadek Januarta Adiguna Winata</strong> &mdash; most people call
-                me <strong>Joey</strong>. I&rsquo;m an Informatics student at
-                <strong>Universitas Udayana</strong> in Bali, focused on applied Artificial
-                Intelligence, Machine Learning, and Indonesian Natural Language Processing.
-              </p>
-              <p class="about-body">
-                My work centers on understanding how models interpret Indonesian text, acoustic
-                signals, and behavioral data &mdash; from fine-tuning language encoders like
-                IndoBERT to building spectrogram-based neural classifiers and clean, purposeful
-                interfaces around them.
-              </p>
+      <!-- Section 01: About -->
+      <section class="section section-about" id="about" aria-labelledby="about-heading">
+        <div class="about-split">
+          <div class="about-content">
+            <div class="about-header">
+              <h2 class="section-title about-title" id="about-heading">
+                <span class="about-title-index">01 //</span> ABOUT
+              </h2>
+              <span class="about-accent-line" aria-hidden="true"></span>
+              <p class="about-identity-label">Identity &amp; Focus</p>
             </div>
+
+            <p class="about-lead">
+              I&rsquo;m <strong>I Kadek Januarta Adiguna Winata</strong> &mdash; most people call
+              me <strong>Joey</strong>. I&rsquo;m an Informatics student at
+              <strong>Universitas Udayana</strong> in Bali, focused on applied Artificial
+              Intelligence, Machine Learning, and Indonesian Natural Language Processing.
+            </p>
 
             <dl class="spec-table" aria-label="Profile specifications">
               <div class="spec-row">
@@ -139,10 +148,34 @@
               <div class="spec-row">
                 <dt>STATUS</dt>
                 <dd class="status-live">
-                  <span class="badge-dot" aria-hidden="true"></span>Open to Collaborate
+                  <span class="status-dot" aria-hidden="true"></span>Open to Collaborate
                 </dd>
               </div>
             </dl>
+
+            <div class="about-actions">
+              <a
+                href="/cv.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-outline about-cv-btn"
+              >
+                <span>Lihat CV</span>
+                <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="about-portrait">
+            <img
+              src="/foto.jpg"
+              alt="Foto Januarta"
+              class="about-portrait-img"
+              width="768"
+              height="1024"
+              loading="lazy"
+            />
+            <div class="about-portrait-fade" aria-hidden="true"></div>
           </div>
         </div>
       </section>
@@ -197,11 +230,10 @@
                 <span class="project-num">PRJ_03</span>
                 <span class="project-scope">GROUP PROJECT</span>
               </div>
-              <h3 class="project-name">ORBIT &mdash; Customer Segmentation</h3>
+              <h3 class="project-name">Pawsphere</h3>
               <p class="project-desc">
-                Collaborative customer segmentation system pairing Recency, Frequency, and Monetary
-                (RFM) behavioral modeling with K-Means clustering to surface actionable customer
-                profiles.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum, aperiam. Quisquam, voluptatum, quod, quia voluptates quibusdam
+                quibusdam quae, quos, quidem, quia voluptates quibusdam quibusdam quae, quos
               </p>
               <ul class="tag-list" aria-label="Technologies used">
                 <li>RFM Analysis</li>
@@ -299,22 +331,64 @@
               engineering projects? Reach out through any of the channels below.
             </p>
 
-            <div class="contact-rows">
-              <div class="contact-row">
+            <div class="contact-email-block" aria-label="Direct email contact">
+              <div class="contact-email-header">
                 <span class="contact-label">EMAIL</span>
-                <span class="contact-value">joey@example.com</span>
-                <span class="contact-tag">PLACEHOLDER</span>
+                <span class="contact-email-address" id="contact-email-display"></span>
               </div>
-              <div class="contact-row">
+
+              <div class="contact-email-actions">
+                <a href="#" id="contact-mailto" class="btn-primary contact-email-btn">
+                  <span>Contact Email</span>
+                  <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+                <a
+                  href="#"
+                  id="contact-gmail"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-outline contact-email-btn"
+                >
+                  <span>Open in Gmail</span>
+                  <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+                </a>
+                <button type="button" id="contact-copy" class="btn-outline contact-email-btn">
+                  Copy Email
+                </button>
+              </div>
+
+              <p id="contact-copy-fallback" class="contact-copy-fallback" hidden>
+                Copy manually: <code id="contact-copy-fallback-value"></code>
+              </p>
+              <span
+                id="contact-copy-status"
+                class="sr-only"
+                role="status"
+                aria-live="polite"
+              ></span>
+            </div>
+
+            <div class="contact-rows">
+              <a
+                href="https://github.com/JanuartaAdiguna"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-row"
+              >
                 <span class="contact-label">GITHUB</span>
-                <span class="contact-value">github.com/your-username</span>
-                <span class="contact-tag">PLACEHOLDER</span>
-              </div>
-              <div class="contact-row">
+                <span class="contact-value">github.com/JanuartaAdiguna</span>
+                <span class="contact-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/januarta-adiguna"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-row"
+              >
                 <span class="contact-label">LINKEDIN</span>
-                <span class="contact-value">linkedin.com/in/your-profile</span>
-                <span class="contact-tag">PLACEHOLDER</span>
-              </div>
+                <span class="contact-value">linkedin.com/in/januarta-adiguna</span>
+                <span class="contact-arrow" aria-hidden="true">&#8599;</span>
+              </a>
             </div>
           </div>
         </div>
