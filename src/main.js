@@ -3,7 +3,9 @@ import Lenis from 'lenis';
 import 'lenis/dist/lenis.css';
 import './styles/main.css';
 import { initEdgerunnersMoon } from './ascii/edgerunnersMoon.js';
+import { initCvLink } from './components/certificates.js';
 import { initContactEmail } from './components/contactEmail.js';
+import { initFilterableGrids } from './components/filterableGrids.js';
 import { initScrambleText } from './components/scrambleText.js';
 import { initTechMarquee } from './components/techMarquee.js';
 
@@ -77,6 +79,15 @@ async function bootstrap() {
   const marqueeTrack = document.getElementById('tech-marquee-track');
   initTechMarquee(marqueeTrack);
   initContactEmail();
+  initCvLink();
+  initFilterableGrids({
+    getReducedMotion: () => reducedMotionQuery.matches,
+    onLayoutChange: () => {
+      if (lenis) {
+        lenis.resize();
+      }
+    },
+  });
 
   const scrambleEl = document.getElementById('hero-scramble');
   if (scrambleEl) {

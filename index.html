@@ -8,7 +8,7 @@
       content="I Kadek Januarta Adiguna Winata (Joey) — Informatics student at Universitas Udayana focusing on applied AI/ML and Indonesian NLP."
     />
     <meta name="theme-color" content="#050505" />
-    <title>JOEY.DEV — Applied AI/ML &amp; Indonesian NLP</title>
+    <title>Joey Space - A Personal Portofolio Website</title>
   </head>
   <body>
     <!-- Subtle matte terminal grain overlay -->
@@ -118,10 +118,9 @@
             </div>
 
             <p class="about-lead">
-              I&rsquo;m <strong>I Kadek Januarta Adiguna Winata</strong> &mdash; most people call
-              me <strong>Joey</strong>. I&rsquo;m an Informatics student at
+              I&rsquo;m <strong>I Kadek Januarta (Joey) Adiguna Winata</strong>. I&rsquo;m an Informatics student at
               <strong>Universitas Udayana</strong> in Bali, focused on applied Artificial
-              Intelligence, Machine Learning, and Indonesian Natural Language Processing.
+              Intelligence, Machine Learning, and Natural Language Processing.
             </p>
 
             <dl class="spec-table" aria-label="Profile specifications">
@@ -155,12 +154,13 @@
 
             <div class="about-actions">
               <a
+                id="view-cv-link"
                 href="/cv.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn-outline about-cv-btn"
               >
-                <span>Lihat CV</span>
+                <span>View CV</span>
                 <span class="btn-arrow" aria-hidden="true">&#8599;</span>
               </a>
             </div>
@@ -183,137 +183,48 @@
       <!-- Section 02: Projects -->
       <section class="section" id="projects" aria-labelledby="projects-heading">
         <div class="container">
-          <div class="section-header">
+          <div class="section-header section-header-inline">
             <p class="section-index">02 // SELECTED WORK</p>
-            <h2 class="section-title" id="projects-heading">Projects</h2>
+            <div class="section-title-row">
+              <h2 class="section-title" id="projects-heading">Projects</h2>
+              <span class="section-title-divider" aria-hidden="true"></span>
+              <p class="section-subtitle">Selected work and milestones</p>
+            </div>
           </div>
 
-          <div class="projects-grid">
-            <article class="project-card">
-              <div class="project-meta">
-                <span class="project-num">PRJ_01</span>
-                <span class="project-scope">INDONESIAN NLP</span>
-              </div>
-              <h3 class="project-name">AI Involvement Classification in Student Essays</h3>
-              <p class="project-desc">
-                Indonesian text classification model built with IndoBERT to identify and classify
-                levels of AI involvement across student-written academic essays.
-              </p>
-              <ul class="tag-list" aria-label="Technologies used">
-                <li>IndoBERT</li>
-                <li>Indonesian NLP</li>
-                <li>Text Classification</li>
-                <li>Transformers</li>
-              </ul>
-            </article>
+          <div
+            class="filter-bar"
+            id="projects-filters"
+            role="group"
+            aria-label="Filter projects by category"
+          ></div>
 
-            <article class="project-card">
-              <div class="project-meta">
-                <span class="project-num">PRJ_02</span>
-                <span class="project-scope">AUDIO DEEP LEARNING</span>
-              </div>
-              <h3 class="project-name">Speech Emotion Recognition</h3>
-              <p class="project-desc">
-                Acoustic emotion recognition pipeline extracting Mel-Spectrogram representations
-                from the RAVDESS speech dataset for classification with a 2D CNN architecture.
-              </p>
-              <ul class="tag-list" aria-label="Technologies used">
-                <li>2D CNN</li>
-                <li>Mel-Spectrogram</li>
-                <li>RAVDESS</li>
-                <li>Audio ML</li>
-              </ul>
-            </article>
-
-            <article class="project-card">
-              <div class="project-meta">
-                <span class="project-num">PRJ_03</span>
-                <span class="project-scope">GROUP PROJECT</span>
-              </div>
-              <h3 class="project-name">Pawsphere</h3>
-              <p class="project-desc">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum, aperiam. Quisquam, voluptatum, quod, quia voluptates quibusdam
-                quibusdam quae, quos, quidem, quia voluptates quibusdam quibusdam quae, quos
-              </p>
-              <ul class="tag-list" aria-label="Technologies used">
-                <li>RFM Analysis</li>
-                <li>K-Means</li>
-                <li>Clustering</li>
-                <li>Data Mining</li>
-              </ul>
-            </article>
-
-            <article class="project-card">
-              <div class="project-meta">
-                <span class="project-num">PRJ_04</span>
-                <span class="project-scope">TEAM PROJECT</span>
-              </div>
-              <h3 class="project-name">SIRANA &mdash; Air Information UI/UX Proposal</h3>
-              <p class="project-desc">
-                Team UI/UX design proposal for an air and atmospheric information platform,
-                structuring environmental readings into a clear, readable user journey.
-              </p>
-              <ul class="tag-list" aria-label="Technologies used">
-                <li>UI/UX Proposal</li>
-                <li>Information Architecture</li>
-                <li>Air Information</li>
-                <li>Interaction Design</li>
-              </ul>
-            </article>
-          </div>
+          <div class="cards-grid" id="projects-grid" aria-live="polite"></div>
+          <div class="grid-more-wrap" id="projects-more" hidden></div>
         </div>
       </section>
 
       <!-- Section 03: Skills -->
       <section class="section" id="skills" aria-labelledby="skills-heading">
         <div class="container">
-          <div class="section-header">
+          <div class="section-header section-header-inline">
             <p class="section-index">03 // CAPABILITIES</p>
-            <h2 class="section-title" id="skills-heading">Skills &amp; Domains</h2>
+            <div class="section-title-row">
+              <h2 class="section-title" id="skills-heading">Skills &amp; Domains</h2>
+              <span class="section-title-divider" aria-hidden="true"></span>
+              <p class="section-subtitle">Technical foundations and creative craft</p>
+            </div>
           </div>
 
-          <ol class="skills-list">
-            <li class="skill-row">
-              <span class="skill-num">01</span>
-              <h3 class="skill-name">NLP</h3>
-              <p class="skill-detail">
-                Indonesian text preprocessing, transformer fine-tuning (IndoBERT), tokenization,
-                and sequence classification pipelines.
-              </p>
-            </li>
-            <li class="skill-row">
-              <span class="skill-num">02</span>
-              <h3 class="skill-name">Machine Learning</h3>
-              <p class="skill-detail">
-                Supervised and unsupervised workflows, 2D CNN modeling, RFM feature engineering,
-                and K-Means clustering.
-              </p>
-            </li>
-            <li class="skill-row">
-              <span class="skill-num">03</span>
-              <h3 class="skill-name">Multimedia Processing</h3>
-              <p class="skill-detail">
-                Speech signal analysis, Mel-Spectrogram extraction, image pixel processing, and
-                real-time HTML5 Canvas rendering.
-              </p>
-            </li>
-            <li class="skill-row">
-              <span class="skill-num">04</span>
-              <h3 class="skill-name">Web Development</h3>
-              <p class="skill-detail">
-                Semantic HTML, structured CSS design systems, vanilla JavaScript, Vite tooling,
-                and performance-aware responsive UI.
-              </p>
-            </li>
-            <li class="skill-row">
-              <span class="skill-num">05</span>
-              <h3 class="skill-name">Network Security</h3>
-              <p class="skill-detail">
-                Networking fundamentals, protocol inspection, and foundational defensive security
-                practices.
-              </p>
-            </li>
-          </ol>
+          <div
+            class="filter-bar"
+            id="skills-filters"
+            role="group"
+            aria-label="Filter skills by category"
+          ></div>
+
+          <div class="cards-grid" id="skills-grid" aria-live="polite"></div>
+          <div class="grid-more-wrap" id="skills-more" hidden></div>
         </div>
       </section>
 
@@ -327,7 +238,7 @@
 
           <div class="contact-panel">
             <p class="contact-intro">
-              Interested in collaborating on applied AI/ML experiments, Indonesian NLP research, or
+              Interested in collaborating on applied AI/ML experiments, NLP research, or
               engineering projects? Reach out through any of the channels below.
             </p>
 
